@@ -1,0 +1,3 @@
+# Courses
+
+With over a decade of experience in all facets of mathematical optimization, I can confidently say that there are very few things in this industry I have not seen. On top of this, I have taught Masters, PhD and postgraduate courses as well as practitioners all over the world. So I decided to distill all of this into a series of courses and workshops where I will teach you all I know about this thing called mathematical optimization.

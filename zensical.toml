@@ -11,6 +11,12 @@ repo_name = "Link to repo"
 
 nav = [
   { "Home" = "blog/index.md" },
+  { "Courses" = [
+    "courses/index.md",
+    "courses/intro-to-math-opt.md",
+    "courses/math-opt-and-ai.md",
+    "courses/math-opt-to-production.md"
+  ]},
   { "Side projects" = [
         "side_projects/index.md",
         "side_projects/parametric-programming.md",
@@ -55,3 +61,11 @@ toggle.name = "Switch to system preference"
 
 [project.plugins.redirects.redirect_maps]
 "index.md" = "blog/index.md"
+
+[[project.extra.social]]
+icon = "fontawesome/brands/github"
+link = "https://github.com/RichardOberdieck/"
+
+[[project.extra.social]]
+icon = "fontawesome/brands/linkedin"
+link = "https://www.linkedin.com/in/oberdieck/"
