@@ -1,0 +1,57 @@
+[project]
+site_name = "Richard Oberdieck"
+site_url = "https://oberdieck.dk/"
+site_description = "Personal blog and side projects by Richard Oberdieck"
+site_author = "Richard Oberdieck"
+docs_dir = "docs"
+site_dir = "site"
+use_directory_urls = true
+repo_url = "https://github.com/RichardOberdieck/personal-homepage"
+repo_name = "Link to repo"
+
+nav = [
+  { "Home" = "blog/index.md" },
+  { "Side projects" = [
+        "side_projects/index.md",
+        "side_projects/parametric-programming.md",
+        "side_projects/tech-talks.md"] },
+  { "About me" = "about-me.md" },
+]
+
+[project.theme]
+variant = "classic"
+favicon = "assets/favicon.png"
+language = "en"
+
+features = [
+  "navigation.tabs",
+  "navigation.sections",
+]
+
+[project.theme.icon]
+repo = "fontawesome/brands/github"
+
+# Palette toggle for automatic mode
+[[project.theme.palette]]
+media = "(prefers-color-scheme)"
+toggle.icon = "lucide/sun-moon"
+toggle.name = "Switch to light mode"
+
+# Palette toggle for light mode
+[[project.theme.palette]]
+media = "(prefers-color-scheme: light)"
+scheme = "default"
+toggle.icon = "lucide/sun"
+toggle.name = "Switch to dark mode"
+
+# Palette toggle for dark mode
+[[project.theme.palette]]
+media = "(prefers-color-scheme: dark)"
+scheme = "slate"
+toggle.icon = "lucide/moon"
+toggle.name = "Switch to system preference"
+
+[project.plugins.blog]
+
+[project.plugins.redirects.redirect_maps]
+"index.md" = "blog/index.md"
