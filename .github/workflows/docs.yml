@@ -2,7 +2,6 @@ name: Documentation
 on:
   push:
     branches:
-      - master
       - main
 permissions:
   contents: read
@@ -20,7 +19,7 @@ jobs:
       - uses: actions/setup-python@v6
         with:
           python-version: 3.14
-      - run: uv pip install zensical
+      - run: pip install zensical
       - run: zensical build --clean 
       - uses: actions/upload-pages-artifact@v5
         with:
