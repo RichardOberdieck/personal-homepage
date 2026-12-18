@@ -10,7 +10,7 @@ repo_url = "https://github.com/RichardOberdieck/personal-homepage"
 repo_name = "Link to repo"
 
 nav = [
-  { "Home" = ["blog/index.md"] },
+  { "Home" = "blog/index.md" },
   { "Side projects" = [
         "side_projects/index.md",
         "side_projects/parametric-programming.md",
@@ -52,3 +52,6 @@ toggle.icon = "lucide/moon"
 toggle.name = "Switch to system preference"
 
 [project.plugins.blog]
+
+[project.plugins.redirects.redirect_maps]
+"index.md" = "blog/index.md"
