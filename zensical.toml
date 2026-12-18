@@ -19,7 +19,7 @@ nav = [
 ]
 
 [project.theme]
-variant = "classic"
+variant = "modern"
 favicon = "assets/favicon.png"
 language = "en"
 
